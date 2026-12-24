@@ -1,0 +1,41 @@
+{
+  "name": "share",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "update:servers": "ts-node ./tools/update-servers.ts"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "react-icons": "^5.0.0",
+    "react-use": "^17.5.1",
+    "tailwind-merge": "^3.3.0",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^2.0.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "npm:types-react@19.0.0-rc.1",
+    "@types/react-dom": "npm:types-react-dom@19.0.0",
+    "eslint": "^10.0.0",
+    "eslint-config-next": "16.5.1",
+    "postcss": "^8.5.35",
+    "prettier": "^3.3.3",
+    "prettier-plugin-tailwindcss": "^0.8.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^6.0.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "npm:types-react@19.0.0-rc.1",
+      "@types/react-dom": "npm:types-react-dom@19.0.0"
+    }
+  }
+}
